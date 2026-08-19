@@ -1,7 +1,8 @@
-INCLUDE = /usr/local/raylib/include
-LIB = /usr/local/raylib/lib/libraylib.a
+RAYLIB = /usr/local/raylib
+INCLUDE = $(RAYLIB)/include
+LIB = $(RAYLIB)/lib/libraylib.a
 OPTIONS = -lGL -lm -lX11 -Wno-switch -Wall
-SOURCES := $(wildcard *.c)
+SOURCES := $(wildcard src/*.c)
 
 pong: $(SOURCES)
 	gcc $^ $(LIB) -I$(INCLUDE) -o $@ $(OPTIONS)
