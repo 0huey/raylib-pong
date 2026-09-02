@@ -14,7 +14,7 @@ typedef struct Application {
 } Application;
 
 void ChangeScreen(GameScreen new_screen);
-void TitleScreenInit(void);
+void TitleScreenInit(Application* app);
 void TitleScreenUpdate(void);
-void GameplayScreenInit(void);
+void GameplayScreenInit(Application* app);
 void GameplayScreenUpdate(void);

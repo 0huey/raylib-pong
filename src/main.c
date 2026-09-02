@@ -28,13 +28,11 @@ void ChangeScreen(GameScreen new_screen) {
 
     switch (new_screen) {
         case TITLE:
-            TitleScreenInit();
-            app.update = &TitleScreenUpdate;
+            TitleScreenInit(&app);
             break;
 
         case GAMEPLAY:
-            GameplayScreenInit();
-            app.update = &GameplayScreenUpdate;
+            GameplayScreenInit(&app);
             break;
 
         default:

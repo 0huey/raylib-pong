@@ -67,7 +67,9 @@ const double powerup_delay = 30.0;
 const int score_padding = 20;
 const int font_size = 20;
 
-void GameplayScreenInit(void) {
+void GameplayScreenInit(Application* app) {
+    app->update = &GameplayScreenUpdate;
+
     game.players[PLAYER1].paddle = (Rectangle){
         .x = paddle_edge_offset,
         .y = GetScreenHeight() / 2 - paddle_height / 2,

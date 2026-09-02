@@ -10,7 +10,9 @@ const int text_size = 30;
 
 struct LogoData logo;
 
-void TitleScreenInit(void) {
+void TitleScreenInit(Application* app) {
+    app->update = &TitleScreenUpdate;
+
     logo.pos.x = GetScreenWidth() / 2;
     logo.pos.y = GetScreenHeight() / 2;
     logo.direction.x = (float)GetRandomValue(-100, 100);
